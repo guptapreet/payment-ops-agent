@@ -1,0 +1,9 @@
+# Only what the image needs. Above all: no .env and no data.
+*
+!package.json
+!package-lock.json
+!tsconfig.json
+!tsconfig.build.json
+!src
+!db
+!public
